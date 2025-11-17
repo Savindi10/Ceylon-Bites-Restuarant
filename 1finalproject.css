@@ -1,0 +1,62 @@
+.heading{
+    text-align: center;
+   
+}
+/*This creates a smooth transition between fully transparent to fully visible.*/
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+/* this conti: reapeat when we use infinite  / if we use only ease-in it happend only one time*/
+.fade-in{
+    animation: fadeIn 5s ease-in infinite;
+}
+
+.main_image{
+    width: 100%;
+    height: 60%;   
+}
+
+/* gallery container*/
+.gallery {
+    display: flex; /* Arrange images in a row */
+    gap: 10px; /* Add spacing between images */
+    margin-top: 20px; /* Add some spacing above the gallery */
+}
+
+/* in here we difine the shapes of navigation bar and basic info*/
+.navigation{
+    background-color: beige;
+    overflow: hidden;
+    padding: 15px 30px;
+    margin:0;
+    border-radius: 50px;
+}
+
+.navigation ul{
+    list-style-type: none; /* remove buttot points of list*/
+    display: flex;  /* this is what make list points get to horizontal line*/
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+
+.navigation li{
+    margin : 20px;
+}
+
+.navigation li a{
+    text-decoration: none;
+    display: block; /*behavior like box*/
+    padding: 10px;
+    color :black;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    
+}

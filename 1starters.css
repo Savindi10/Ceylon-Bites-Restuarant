@@ -1,0 +1,42 @@
+body {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.head{
+    border-radius: 12px;
+    text-align: center;
+    font-style: oblique;
+    border: 2px solid rgb(40, 40, 190);
+    padding: 10px;
+    margin: 20px;
+    display: inline-block;
+    
+}
+
+.priceList{
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.priceTable{
+    border-collapse: collapse;
+    border-spacing: 0;
+    width: 40%;
+    border: 5px solid black;
+    margin-top: 10px;
+}
+
+th,th{
+    text-align:left;
+    padding: 10px;
+    border:2px;
+}
